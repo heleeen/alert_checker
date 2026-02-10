@@ -1,11 +1,19 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    faraday (0.17.1)
-      multipart-post (>= 1.2, < 3)
-    mackerel-client (0.8.0)
-      faraday (~> 0.9)
-    multipart-post (2.1.1)
+    faraday (2.14.1)
+      faraday-net_http (>= 2.0, < 3.5)
+      json
+      logger
+    faraday-net_http (3.4.2)
+      net-http (~> 0.5)
+    json (2.18.1)
+    logger (1.7.0)
+    mackerel-client (0.12.1)
+      faraday (>= 1, < 3)
+    net-http (0.9.1)
+      uri (>= 0.11.1)
+    uri (1.1.1)
 
 PLATFORMS
   ruby
